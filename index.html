@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+<style>
+    input[type="text"]{
+        background-color: lightyellow;
+    }
+    input[required]{
+        border:2px solid red;
+    }
+    input:checked{
+        accent-color: green;
+    }
+    input:enabled{
+        background-color: lightgreen;
+    }
+    input:disabled{
+        background-color: grey;
+    }
+    input:required{
+        border:2px solid black;
+    }
+    input:optional{
+        border:2px solid red;
+    }
+    div:empty{
+        background-color: yellow;
+        height: 50px;
+    }
+    p:not(.special){
+        color:red;
+    }
+    button:hover{
+        background-color:green;
+        color:white;
+    }
+    button:active{
+        background-color: red;
+    }
+
+    input:focus{
+        background-color: lightblue;
+    }
+
+    p:first-child{
+        color:blue;
+    }
+
+    p:last-child{
+        color:green;
+    }
+
+    p:nth-child(2){
+        color: orange;
+    }
+    a[href ^="https"]{
+        color:red;
+    }
+    a[href $=".in"]{
+        color:blue;
+    }
+    a[href*= "Amazon"]{
+        background-color: orange;
+        color:white;
+    }
+    :is(h2,p){
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    :where(input,select){
+        padding:5px;
+    }
+    div:has(p){
+        border:2px solid blue;
+    }
+</style>
+
+
+</head>
+<body>
+    <h2> Student Registration form </h2>
+    <form>
+        <label>Name:</label>
+        <input type="text" required>
+        <br> <br>
+        <label>Email:</label>
+        <input type="text">
+        <br> <br>
+
+        <label>Password:</label>
+        <input type="text" required>
+        <br> <br>
+
+        <label>Gender:</label>
+        <input type="radio">
+        <br> <br>
+
+        <label>Skills:</label>
+        <input type="checkbox" >python
+        <input type="checkbox" >Java
+        <input type="checkbox" >Html
+        <br> <br>
+
+        <label>Course: </label>
+        <select>     
+            <option>Python</option>
+            <option>java</option>
+            <option>html</option>
+        </select>
+        <br>  <br>
+        <input type="text" disabled>
+        <br>
+        <br>
+        <input type="text" optional>
+        <br>
+        <br>
+        <button type="submit">Submit</button>
+
+    </form>
+    <br> <br>
+
+    <a href="https://www.amazon.in/b/?node=29514608031"> Amazon</a>
+    <a href="https://learning.10000coders.in/login"> 10000 coders</a>
+    <br> <br>
+
+    <div>
+        <h2>Heading 1</h2>
+        <p>Paragraph 1</p>
+        <h2>Heading 2</h2>
+        <p>Paragraph 2</p>
+        <p>Paragraph 3</p>
+    </div>
+
+    <p class="one">Apple</p>
+    <p class="one">Banana</p>
+    <p class="one">Mango</p>
+</body>
+</html>
